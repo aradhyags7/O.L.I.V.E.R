@@ -1,0 +1,20 @@
+{
+  "name": "jarvis-ide-bridge",
+  "displayName": "JARVIS IDE Bridge",
+  "description": "Connect JARVIS to project files, editor state, diagnostics, run output and debugging.",
+  "version": "0.1.0",
+  "publisher": "jarvis-local",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "extensionKind": ["workspace"],
+  "activationEvents": ["onStartupFinished"],
+  "capabilities": { "untrustedWorkspaces": { "supported": "limited", "description": "Code execution and edits require a trusted project." }, "virtualWorkspaces": false },
+  "contributes": {
+    "commands": [
+      {"command": "jarvisBridge.status", "title": "JARVIS: Show IDE Connection"},
+      {"command": "jarvisBridge.stop", "title": "JARVIS: Disconnect IDE"},
+      {"command": "jarvisBridge.start", "title": "JARVIS: Connect IDE"}
+    ]
+  }
+}

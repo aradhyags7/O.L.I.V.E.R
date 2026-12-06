@@ -1,0 +1,22 @@
+O.L.I.V.E.R
+
+This project is a modified version of MARK LVII — JARVIS by FatihMakes.
+Copyright (c) 2026 FatihMakes. The upstream license is included in LICENSE.
+This adaptation retains CC BY-NC 4.0 for the Mark-LVII-derived material.
+Original source: https://github.com/FatihMakes/Mark-LVII/tree/752ff618a4e6a4bf2e675866b993071d739cfce2
+License: https://creativecommons.org/licenses/by-nc/4.0/
+
+Modifications include the desktop themes and HUD, avatar and reactor motion,
+wake and speech playback improvements, verified desktop actions, news
+presentation, and the VS Code bridge.
+
+Third-party components
+
+* core/face_model.obj derives from the MediaPipe canonical face geometry.
+  Copyright 2019–2023 The MediaPipe Authors. Only mesh geometry is retained.
+  Source: https://github.com/google-ai-edge/mediapipe
+  Apache 2.0 license: licenses/Apache-2.0.txt
+
+* dashboard/static/crypto-js.min.js contains CryptoJS.
+  Source: https://github.com/brix/crypto-js
+  MIT license and copyright notices: licenses/CryptoJS-MIT.txt
